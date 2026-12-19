@@ -1,0 +1,26 @@
+# Ambientes virtuais
+.venv/
+.venv-*/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Informacoes sensiveis
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Arquivos temporarios
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Arquivo de dependencias anterior
+requeriments.txt
