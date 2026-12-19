@@ -1,0 +1,26 @@
+﻿CONCLUSAO - PROJETO DE PROCESSAMENTO DE LINGUAGEM NATURAL
+SENAI - Triagem de chamados tecnicos
+
+Durante o desenvolvimento da atividade, utilizei técnicas de
+Processamento de Linguagem Natural, TF-IDF e Random Forest
+para criar dois modelos capazes de identificar a categoria
+de um chamado técnico e recomendar o profissional responsável.
+
+Na análise dos dados, identifiquei 2.906 registros duplicados,
+que poderiam comprometer a avaliação dos modelos. Após o
+tratamento, consegui eliminar a repetição de textos idênticos
+entre treinamento e teste.
+
+Os modelos apresentaram uma acurácia média de 94,68% na
+validação cruzada. Entretanto, nos testes com novas descrições,
+obtiveram 65% de acerto na classificação das categorias,
+70% na identificação dos responsáveis e 60% de acerto conjunto.
+
+Minha recomendação é manter os modelos atuais como uma
+primeira versão do projeto, pois atenderam ao objetivo
+didático da atividade.
+
+Para utilização em um ambiente corporativo, seria necessário
+ampliar a diversidade dos dados, melhorar o processamento
+dos textos, realizar novos treinamentos e manter a supervisão
+humana nas classificações.

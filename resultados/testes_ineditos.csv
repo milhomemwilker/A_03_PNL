@@ -1,0 +1,21 @@
+﻿texto,categoria_real,responsavel_real,categoria_previsto,prob_categoria,acerto_categoria,responsavel_previsto,prob_responsavel,acerto_responsavel,acerto_conjunto,previsao_coerente
+usuario nao consegue autenticar no active directory,Acesso,Ana Souza,Infraestrutura,0.35333333333333333,False,Carla Mendes,0.3,False,False,True
+conta de email bloqueada apos tentativas de login,Acesso,Ana Souza,Acesso,0.6333333333333333,True,Ana Souza,0.6066666666666667,True,True,True
+colaborador precisa de permissao administrativa no jira,Acesso,Ana Souza,Acesso,0.5733333333333334,True,Ana Souza,0.5266666666666666,True,True,True
+falha na autenticacao mfa da vpn,Acesso,Ana Souza,Acesso,0.29,True,Ana Souza,0.3933333333333333,True,True,True
+notebook desliga sozinho por excesso de temperatura,Hardware,Bruno Lima,Acesso,0.27666666666666667,False,Ana Souza,0.3,False,False,True
+monitor apresenta imagem piscando,Hardware,Bruno Lima,Infraestrutura,0.4033333333333333,False,Bruno Lima,0.41333333333333333,True,False,False
+impressora nao reconhece o cartucho,Hardware,Bruno Lima,Hardware,0.49666666666666665,True,Bruno Lima,0.51,True,True,True
+mouse usb deixou de funcionar,Hardware,Bruno Lima,Hardware,0.41333333333333333,True,Bruno Lima,0.4266666666666667,True,True,True
+servidor linux apresenta consumo elevado de cpu,Infraestrutura,Carla Mendes,Infraestrutura,0.7166666666666667,True,Carla Mendes,0.7166666666666667,True,True,True
+rede wi-fi apresenta perda de pacotes,Infraestrutura,Carla Mendes,Acesso,0.32,False,Ana Souza,0.31666666666666665,False,False,True
+servidor nginx nao responde as requisicoes,Infraestrutura,Carla Mendes,Infraestrutura,0.97,True,Carla Mendes,0.9833333333333333,True,True,True
+falha de comunicacao entre vlans no firewall,Infraestrutura,Carla Mendes,Acesso,0.5066666666666667,False,Ana Souza,0.48,False,False,True
+docker desktop nao consegue iniciar,Software,Diego Santos,Infraestrutura,0.3566666666666667,False,Diego Santos,0.5866666666666667,True,False,False
+vs code apresenta falha ao carregar extensoes,Software,Diego Santos,Software,0.7133333333333334,True,Diego Santos,0.7166666666666667,True,True,True
+preciso instalar uma nova versao do docker desktop,Software,Diego Santos,Software,0.4533333333333333,True,Diego Santos,0.5566666666666666,True,True,True
+vs code encerra durante a execucao do programa,Software,Diego Santos,Software,0.5633333333333334,True,Diego Santos,0.7,True,True,True
+microsoft teams trava durante uma reuniao,Software,Eduardo Costa,Infraestrutura,0.41,False,Carla Mendes,0.38666666666666666,False,False,True
+excel apresenta erro ao abrir planilhas,Software,Eduardo Costa,Software,0.8733333333333333,True,Eduardo Costa,0.7866666666666666,True,True,True
+photoshop apresenta problema de ativacao,Software,Eduardo Costa,Software,0.4266666666666667,True,Eduardo Costa,0.5133333333333333,True,True,True
+necessario atualizar o microsoft teams,Software,Eduardo Costa,Software,0.35,True,Carla Mendes,0.33,False,False,False

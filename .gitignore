@@ -24,3 +24,6 @@ Thumbs.db
 
 # Arquivo de dependencias anterior
 requeriments.txt
+
+# Arquivos de backup locais
+*.bak-*

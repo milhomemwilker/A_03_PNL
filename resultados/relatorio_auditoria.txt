@@ -1,0 +1,125 @@
+AUDITORIA DOS MODELOS DE TRIAGEM DE CHAMADOS
+Projeto SENAI - Processamento de Linguagem Natural
+
+Experimento A: dataset original com duplicidades.
+Experimento B: dataset tratado sem duplicidades.
+Testes ineditos: chamados simulados.
+Probabilidades estimadas nao calibradas.
+Sobreposicao de textos - original: 100.00%
+Sobreposicao de textos - tratado: 0.00%
+O experimento original apresenta vazamento de dados por duplicidade.
+
+=== ORIGINAL - CATEGORIA ===
+                precision    recall  f1-score   support
+
+        Acesso     1.0000    1.0000    1.0000       154
+      Hardware     1.0000    1.0000    1.0000       144
+Infraestrutura     1.0000    1.0000    1.0000       154
+      Software     1.0000    1.0000    1.0000       148
+
+      accuracy                         1.0000       600
+     macro avg     1.0000    1.0000    1.0000       600
+  weighted avg     1.0000    1.0000    1.0000       600
+
+
+=== ORIGINAL - RESPONSAVEL ===
+               precision    recall  f1-score   support
+
+    Ana Souza     1.0000    1.0000    1.0000       154
+   Bruno Lima     1.0000    1.0000    1.0000       144
+ Carla Mendes     1.0000    1.0000    1.0000       154
+ Diego Santos     1.0000    1.0000    1.0000        57
+Eduardo Costa     1.0000    1.0000    1.0000        91
+
+     accuracy                         1.0000       600
+    macro avg     1.0000    1.0000    1.0000       600
+ weighted avg     1.0000    1.0000    1.0000       600
+
+Acerto conjunto: 100.00%
+Previsoes incoerentes: 0
+
+=== TRATADO - CATEGORIA ===
+                precision    recall  f1-score   support
+
+        Acesso     1.0000    1.0000    1.0000         4
+      Hardware     1.0000    1.0000    1.0000         2
+Infraestrutura     1.0000    1.0000    1.0000         8
+      Software     1.0000    1.0000    1.0000         5
+
+      accuracy                         1.0000        19
+     macro avg     1.0000    1.0000    1.0000        19
+  weighted avg     1.0000    1.0000    1.0000        19
+
+
+=== TRATADO - RESPONSAVEL ===
+               precision    recall  f1-score   support
+
+    Ana Souza     1.0000    1.0000    1.0000         4
+   Bruno Lima     1.0000    1.0000    1.0000         2
+ Carla Mendes     1.0000    1.0000    1.0000         8
+ Diego Santos     1.0000    1.0000    1.0000         2
+Eduardo Costa     1.0000    1.0000    1.0000         3
+
+     accuracy                         1.0000        19
+    macro avg     1.0000    1.0000    1.0000        19
+ weighted avg     1.0000    1.0000    1.0000        19
+
+Acerto conjunto: 100.00%
+Previsoes incoerentes: 0
+
+Validacao cruzada - categoria
+Scores: [0.89473684 1.         1.         0.89473684 0.94444444]
+Media: 0.9468
+Desvio: 0.0471
+
+Validacao cruzada - responsavel
+Scores: [0.89473684 1.         1.         0.89473684 0.94444444]
+Media: 0.9468
+Desvio: 0.0471
+
+=== INEDITOS - CATEGORIA ===
+                precision    recall  f1-score   support
+
+        Acesso     0.5000    0.7500    0.6000         4
+      Hardware     1.0000    0.5000    0.6667         4
+Infraestrutura     0.3333    0.5000    0.4000         4
+      Software     1.0000    0.7500    0.8571         8
+
+      accuracy                         0.6500        20
+     macro avg     0.7083    0.6250    0.6310        20
+  weighted avg     0.7667    0.6500    0.6762        20
+
+
+=== INEDITOS - RESPONSAVEL ===
+               precision    recall  f1-score   support
+
+    Ana Souza     0.5000    0.7500    0.6000         4
+   Bruno Lima     1.0000    0.7500    0.8571         4
+ Carla Mendes     0.4000    0.5000    0.4444         4
+ Diego Santos     1.0000    1.0000    1.0000         4
+Eduardo Costa     1.0000    0.5000    0.6667         4
+
+     accuracy                         0.7000        20
+    macro avg     0.7800    0.7000    0.7137        20
+ weighted avg     0.7800    0.7000    0.7137        20
+
+Acerto conjunto: 60.00%
+Previsoes incoerentes: 3
+
+Arquivos protegidos preservados: True
+Nenhum modelo foi salvo ou sobrescrito.
+A base tratada ainda possui textos semelhantes.
+Os testes simulados nao comprovam desempenho em ambiente real de producao.
+
+=== INTEGRIDADE SHA256 ===
+dataset_chamados.csv: 5e520645f4af5b06aa8c45a41b2f8625edb48b41fa9187638dda996008b41c35
+dataset_chamados_com_responsavel.csv: 7786a0435b76054fac281797d4c124091c11a7eda309740cc23655e393771452
+dataset_chamados_tratado.csv: bc0cfb152072e9951d3a85e76dfb0bdd4a1ea53d99983f14411f5dee9b6b179a
+model-creator.py: d1a4336afc632aadc95575e5ee7a13517a98df31d9f01f3eaa2b83ed45a4646b
+modelo_chamados.pkl: 5186723fe08aeabbc690f3c406c7c207f439aae198e5061dbaa807f8653f7669
+app_ui.py: 78f89850660f9a2ca182020abc6409e3a1a57338fef997dc364736575a4a73cf
+treinar_modelos.py: 87201c19869d0d3ffde3313710c4a7f51513d8b6acc5fb5deac12f1f7999a4a8
+requirements.txt: 2f2442ba765813f1cdd092ccbe3663a30f8bc86135873a55e29d7d1c5fac095d
+.gitignore: a7678199bfd833b3d9eca4af0d2eb7047f83b5e514a97becd62407872090dddb
+auditoria_modelos.py: 89bd662f2ddd88779a44906d9145add9b7d50d664326c5d72fcdadabd5b60d6e
+resultados/teste_matriz_confusao.png: 6978df52a8a9474bc4928717179423e1583623f38ed8ba906e86a7008c17e7e2

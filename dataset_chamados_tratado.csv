@@ -1,0 +1,95 @@
+texto,categoria,responsavel
+erro de licença no teams,Software,Eduardo Costa
+atualizar versão do teams,Software,Eduardo Costa
+notebook superaquecendo,Hardware,Bruno Lima
+preciso de permissão de admin no ad,Acesso,Ana Souza
+instalar o excel na minha máquina,Software,Eduardo Costa
+bloqueio de conta no ad,Acesso,Ana Souza
+alta latência na conexão wi-fi,Infraestrutura,Carla Mendes
+o teams fecha sozinho ao abrir,Software,Eduardo Costa
+mouse parou de funcionar na estação da diretoria,Hardware,Bruno Lima
+tela azul ao abrir o docker desktop,Software,Diego Santos
+erro 500 na api de auth,Infraestrutura,Carla Mendes
+o servidor azure db está fora do ar,Infraestrutura,Carla Mendes
+tela azul ao abrir o teams,Software,Eduardo Costa
+alta latência na vlan 10,Infraestrutura,Carla Mendes
+erro 500 na api de relatórios,Infraestrutura,Carla Mendes
+esqueci minha senha do jira,Acesso,Ana Souza
+mouse parou de funcionar na estação do 2º andar,Hardware,Bruno Lima
+o cluster kubernetes do logística caiu,Infraestrutura,Carla Mendes
+meu monitor não liga,Hardware,Bruno Lima
+token mfa inválido para o salesforce,Acesso,Ana Souza
+o docker desktop fecha sozinho ao abrir,Software,Diego Santos
+disco cheio no servidor tomcat,Infraestrutura,Carla Mendes
+erro de licença no vs code,Software,Diego Santos
+a impressora do 2º andar está travada,Hardware,Bruno Lima
+esqueci minha senha do salesforce,Acesso,Ana Souza
+não consigo logar na vpn,Acesso,Ana Souza
+o servidor aws linux está fora do ar,Infraestrutura,Carla Mendes
+erro de licença no photoshop,Software,Eduardo Costa
+o cluster kubernetes do pagamento caiu,Infraestrutura,Carla Mendes
+erro 500 na api de logística,Infraestrutura,Carla Mendes
+alta latência na subnet de produção,Infraestrutura,Carla Mendes
+o servidor apache está com 100% cpu,Infraestrutura,Carla Mendes
+preciso de um novo headset,Hardware,Bruno Lima
+o servidor apache não responde ping,Infraestrutura,Carla Mendes
+bloqueio de conta no salesforce,Acesso,Ana Souza
+o servidor aws linux está com 100% cpu,Infraestrutura,Carla Mendes
+bloqueio de conta no email,Acesso,Ana Souza
+atualizar versão do photoshop,Software,Eduardo Costa
+esqueci minha senha do slack,Acesso,Ana Souza
+tela azul ao abrir o vs code,Software,Diego Santos
+disco cheio no servidor nginx,Infraestrutura,Carla Mendes
+alta latência na rota do firewall,Infraestrutura,Carla Mendes
+token mfa inválido para o email,Acesso,Ana Souza
+o servidor apache reiniciou sozinho,Infraestrutura,Carla Mendes
+o photoshop fecha sozinho ao abrir,Software,Eduardo Costa
+preciso de permissão de admin no jira,Acesso,Ana Souza
+a impressora da recepção está travada,Hardware,Bruno Lima
+o cluster kubernetes do relatórios caiu,Infraestrutura,Carla Mendes
+mouse parou de funcionar na estação do financeiro,Hardware,Bruno Lima
+instalar o docker desktop na minha máquina,Software,Diego Santos
+o excel fecha sozinho ao abrir,Software,Eduardo Costa
+disco cheio no servidor aws linux,Infraestrutura,Carla Mendes
+preciso de permissão de admin no email,Acesso,Ana Souza
+bloqueio de conta no jira,Acesso,Ana Souza
+o servidor azure db reiniciou sozinho,Infraestrutura,Carla Mendes
+erro de licença no docker desktop,Software,Diego Santos
+erro de licença no excel,Software,Eduardo Costa
+tela azul ao abrir o excel,Software,Eduardo Costa
+instalar o vs code na minha máquina,Software,Diego Santos
+preciso de permissão de admin no slack,Acesso,Ana Souza
+mouse parou de funcionar na estação da recepção,Hardware,Bruno Lima
+bloqueio de conta no slack,Acesso,Ana Souza
+esqueci minha senha do email,Acesso,Ana Souza
+a impressora do financeiro está travada,Hardware,Bruno Lima
+o servidor tomcat está com 100% cpu,Infraestrutura,Carla Mendes
+tela azul ao abrir o photoshop,Software,Eduardo Costa
+o servidor aws linux não responde ping,Infraestrutura,Carla Mendes
+o servidor tomcat reiniciou sozinho,Infraestrutura,Carla Mendes
+atualizar versão do vs code,Software,Diego Santos
+disco cheio no servidor apache,Infraestrutura,Carla Mendes
+a impressora da diretoria está travada,Hardware,Bruno Lima
+atualizar versão do excel,Software,Eduardo Costa
+erro 500 na api de pagamento,Infraestrutura,Carla Mendes
+token mfa inválido para o jira,Acesso,Ana Souza
+instalar o photoshop na minha máquina,Software,Eduardo Costa
+o servidor azure db não responde ping,Infraestrutura,Carla Mendes
+token mfa inválido para o ad,Acesso,Ana Souza
+instalar o teams na minha máquina,Software,Eduardo Costa
+o vs code fecha sozinho ao abrir,Software,Diego Santos
+atualizar versão do docker desktop,Software,Diego Santos
+o servidor nginx reiniciou sozinho,Infraestrutura,Carla Mendes
+preciso de permissão de admin no salesforce,Acesso,Ana Souza
+o cluster kubernetes do auth caiu,Infraestrutura,Carla Mendes
+o servidor aws linux reiniciou sozinho,Infraestrutura,Carla Mendes
+o servidor nginx está com 100% cpu,Infraestrutura,Carla Mendes
+esqueci minha senha do ad,Acesso,Ana Souza
+o servidor tomcat não responde ping,Infraestrutura,Carla Mendes
+o servidor nginx não responde ping,Infraestrutura,Carla Mendes
+disco cheio no servidor azure db,Infraestrutura,Carla Mendes
+token mfa inválido para o slack,Acesso,Ana Souza
+o servidor apache está fora do ar,Infraestrutura,Carla Mendes
+o servidor nginx está fora do ar,Infraestrutura,Carla Mendes
+o servidor azure db está com 100% cpu,Infraestrutura,Carla Mendes
+o servidor tomcat está fora do ar,Infraestrutura,Carla Mendes
