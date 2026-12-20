@@ -10,10 +10,10 @@
 
 Curso de Inteligência Artificial Generativa.
 
-- Versão do projeto: 0.5.0
+- Versão do projeto: 0.6.0
 - Versão dos modelos: V1
 - Versão da interface: V1.1
-- Data: 19/12/2026
+- Data: 20/12/2026
 - Status: em desenvolvimento
 
 ## 1. Objetivo
@@ -30,7 +30,8 @@ a necessidade de supervisão humana.
 
 | Tecnologia | Versão | Finalidade |
 |---|---|---|
-| Python | 3.12.0 | Desenvolvimento |
+| Python | 3.12.0 / 3.12.13 | Windows / Ubuntu |
+| Pyenv | 2.7.1 | Gerenciamento do Python no Ubuntu |
 | pandas | 3.1.2 | Manipulação dos dados |
 | scikit-learn | 1.10.0 | Machine Learning |
 | spaCy | 3.8.21 | Processamento linguístico e NER |
@@ -209,8 +210,20 @@ Foram aplicadas duas correções:
 - MEL-006: suspender orientações técnicas quando
   categoria e responsável forem incompatíveis.
 
-As alterações passaram pela validação de sintaxe,
-mas os testes de regressão permanecem pendentes.
+As alterações passaram pela validação de sintaxe e pelos seis testes de regressão realizados no Ubuntu.
+
+| Teste | Cenário | Resultado |
+|---|---|---|
+| R01 | Vocabulário desconhecido | Aprovado |
+| R02 | Previsões incoerentes | Aprovado |
+| R03 | Previsões coerentes | Aprovado |
+| R04 | Reconhecimento de entidades | Aprovado |
+| R05 | Entrada contendo apenas espaços | Aprovado |
+| R06 | Limpeza do histórico | Aprovado |
+
+Resultado: 6/6 testes funcionais aprovados. Esse resultado não representa a acurácia dos modelos.
+
+O contador inclui entradas não vazias cuja classificação foi suspensa. A diferenciação entre chamados recebidos e classificados permanece como melhoria futura.
 
 ## 8. Estrutura do projeto
 
@@ -231,6 +244,7 @@ A_03_PNL/
 ├── conclusao.txt
 ├── requirements.txt
 ├── .gitignore
+├── RELATORIO_MIGRACAO.md
 └── README.md
 ```
 
@@ -267,6 +281,44 @@ executar novamente o treinamento para usar a interface.
 
 Carregue somente arquivos pickle/joblib de origem confiável.
 
+### Executar no Ubuntu
+
+Ambiente validado em 20/12/2026: Ubuntu 26.04.1 LTS, Python nativo 3.14.4, Python do projeto 3.12.13, Pyenv 2.7.1 e Pip 26.3.1.
+
+Com o Pyenv e as dependências de compilação previamente instalados, execute na pasta do projeto, em uma instalação sem ambiente virtual existente:
+
+```bash
+pyenv install -s 3.12.13
+PYENV_VERSION=3.12.13 pyenv exec python -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip==26.3.1
+python -m pip install --only-binary=:all: -r requirements.txt
+python -m pip check
+```
+
+Para executar a aplicação com o ambiente virtual ativo:
+
+```bash
+python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502
+```
+
+Acesse: http://127.0.0.1:8502. Para encerrar, pressione Ctrl+C e execute `deactivate`.
+
+### Validação da migração Windows para Ubuntu
+
+| Indicador | Resultado |
+|---|---|
+| Etapas da migração | 9/9 concluídas |
+| Testes de regressão | 6/6 aprovados |
+| Integridade SHA-256 dos modelos | 3/3 aprovados |
+| Conflitos de dependências | Nenhum detectado |
+| Resultados da auditoria preservados | 12/12 arquivos |
+| Novos treinamentos | Nenhum |
+| Alterações nos códigos durante a migração | Nenhuma |
+| Integridade do repositório Git | Validada |
+
+O Python nativo foi preservado. Os modelos treinados no Windows foram carregados e utilizados no Ubuntu sem retreinamento.
+
 ### Treinamento e auditoria
 
 O script treinar_modelos.py executa os experimentos
@@ -276,8 +328,9 @@ O script auditoria_modelos.py gera métricas, gráficos
 e relatórios. Por segurança, ele interrompe a execução
 quando os arquivos de saída já existem.
 
-Os resultados publicados correspondem à auditoria
-realizada no ambiente de desenvolvimento.
+Os resultados publicados correspondem à auditoria realizada no ambiente de desenvolvimento.
+
+A reprodução integral da auditoria em uma instalação nova permanece pendente. O script inclui uma verificação de um arquivo preliminar não publicado. Também será necessário revisar a portabilidade dos hashes entre Windows e Linux e o tratamento de saídas existentes. Os resultados originais foram preservados.
 
 ## 10. Status e próximas etapas
 
@@ -292,9 +345,13 @@ realizada no ambiente de desenvolvimento.
 - [x] Desenvolvimento da interface Streamlit.
 - [x] Dez testes funcionais iniciais.
 - [x] Aplicação das correções BUG-006 e MEL-006.
-- [ ] Testes de regressão da interface V1.1.
+- [x] Testes de regressão da interface V1.1.
 - [ ] Relatório consolidado de bugs e melhorias.
-- [ ] Validação final no Ubuntu.
+- [x] Validação final no Ubuntu.
+- [x] Validação da visibilidade pública do repositório.
+- [ ] Revisão dos comentários didáticos dos códigos Python.
+- [ ] Reprodução integral da auditoria em uma nova instalação.
+- [ ] Diferenciação entre chamados recebidos e classificados.
 - [ ] Ampliação da diversidade do dataset.
 
 Dos dez testes funcionais iniciais, nove foram aprovados
@@ -315,7 +372,11 @@ acadêmica, ampliar a diversidade dos dados e realizar
 novos treinamentos e avaliações antes de uma implantação
 em ambiente corporativo.
 
+A migração para Ubuntu demonstrou a portabilidade da aplicação e dos modelos treinados. A aprovação dos testes funcionais não elimina as limitações de generalização dos modelos V1.
+
 Consulte também o arquivo [conclusao.txt](conclusao.txt).
+
+Para detalhes da migração, consulte o [Relatório de Migração](RELATORIO_MIGRACAO.md).
 
 ## 12. Histórico de versões
 
@@ -326,6 +387,7 @@ Consulte também o arquivo [conclusao.txt](conclusao.txt).
 | 0.3.0 | Armazenamento e validação do modelo |
 | 0.4.0 | Interface original e testes manuais |
 | 0.5.0 | Random Forest, auditoria, recomendação de responsável e interface V1.1 |
+| 0.6.0 | Migração para Ubuntu, testes de regressão e documentação multiplataforma |
 
 ---
 
